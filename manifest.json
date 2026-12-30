@@ -1,0 +1,17 @@
+{
+    "id": "template-mod",
+    "name": "Template Mod",
+    "description": "A template mod to be used as a base by mod developers.",
+    "author": "Your name here!",
+    "version": {
+        "major": 1,
+        "minor": 0,
+        "revision": 0,
+        "string": "1.0.0"
+    },
+    "required_loader_version": {
+        "major": 0,
+        "minor": 0,
+        "revision": 0
+    }
+}
